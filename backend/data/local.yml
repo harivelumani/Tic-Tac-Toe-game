@@ -1,0 +1,20 @@
+name: nakama-node-1
+data_dir: "./data"
+
+logger:
+  stdout: true
+  level: "debug"
+  
+runtime:
+  env:
+    - "RUNTIME_ENV=local"
+  http_key: "defaulthttpkey"
+  
+socket:
+  server_key: "defaultkey"
+  port: 7350
+  
+console:
+  port: 7351
+  username: "admin"
+  password: "password"
